@@ -78,6 +78,7 @@
 			<Role>mcp_ПолныеПрава</Role>
 			<Role>mcp_БазоваяРоль</Role>
 			<Role>mcp_ИнструментМетаданные</Role>
+			<Role>mcp_ИнструментКопированиеДокумента</Role>
 			<Role>mcp_РесурсОписаниеСинтаксиса</Role>
 			<CommonModule>mcp_ОбщегоНазначения</CommonModule>
 			<CommonModule>mcp_Диспетчер</CommonModule>
@@ -89,6 +90,7 @@
 			<HTTPService>mcp_APIBackend</HTTPService>
 			<DataProcessor>mcp_УправлениеСервером</DataProcessor>
 			<DataProcessor>mcp_ИнструментДанныеОКонфигурации</DataProcessor>
+			<DataProcessor>mcp_ИнструментКопированиеДокумента</DataProcessor>
 			<DataProcessor>mcp_РесурсОписаниеСинтаксисаВстроенногоЯзыка</DataProcessor>
 			<DataProcessor>mcp_Компоненты</DataProcessor>
 		</ChildObjects>
